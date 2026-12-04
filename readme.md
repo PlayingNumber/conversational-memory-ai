@@ -125,7 +125,14 @@ git init
 git add .
 git commit -m "Initial commit: streaming memory chat assistant with Ollama and Gemma"
 git branch -M main
-git remote add origin https://github.com/<your-username>/memory-chat-assistant.git
+
+# 1. Install and Authenticate GitHub CLI
+winget install --id GitHub.cli
+gh auth login
+# Create a public (or --private) repo on GitHub, set origin, and push
+git repo create conversational-memory-ai --public --source=. --remote=origin --push
+
+git remote add origin https://github.com/PlayingNumber/memory-chat-assistant.git
 git push -u origin main
 ```
 
