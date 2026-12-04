@@ -1,0 +1,5 @@
+{
+  "csv_project_demo": {
+    "library_constraint": "Use only the Python standard library. No external libraries."
+  }
+}
