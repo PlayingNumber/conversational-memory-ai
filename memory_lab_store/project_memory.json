@@ -1,0 +1,6 @@
+{
+  "csv_cli_assistant": {
+    "prohibited_library": "pandas is strictly prohibited; use Python's csv module",
+    "file_encoding": "UTF-8 with header row on row 1"
+  }
+}
