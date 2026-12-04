@@ -1,16 +1,10 @@
-# ============================================================
+
 
 # 1. CREATE PROJECT FOLDER, VENV & INSTALL PACKAGES
 
-# ============================================================
-
 Set-Location C:\AI\Projects
-
 mkdir conversational-memory-ai
-
 Set-Location C:\AI\Projects\conversational-memory-ai
-
-
 
 mkdir src
 
@@ -26,11 +20,11 @@ pip install ollama
 
 
 
-# ============================================================
+
 
 # 2. INSTALL & CHECK OLLAMA + GEMMA MODEL
 
-# ============================================================
+
 
 ollama --version
 
@@ -44,11 +38,11 @@ ollama show gemma4
 
 
 
-# ============================================================
+
 
 # 3. CREATE .gitignore (RUN IN PROJECT ROOT)
 
-# ============================================================
+
 
 @'
 
@@ -86,11 +80,11 @@ __pycache__/
 
 
 
-# ============================================================
+
 
 # 4. CREATE GITHUB REPO VIA CLI & FIRST PUSH
 
-# ============================================================
+
 
 # Install & sign in to GitHub CLI (skip if already installed & logged in)
 
@@ -126,11 +120,11 @@ gh repo view --web
 
 
 
-# ============================================================
+
 
 # 5. FIX REMOTE URL IF 'origin' ALREADY EXISTS WITH WRONG URL
 
-# ============================================================
+
 
 # Replace <your-username> with your GitHub username
 
@@ -144,11 +138,11 @@ git push -u origin main
 
 
 
-# ============================================================
+
 
 # 6. EVERYDAY USAGE COMMANDS (RUNNING & UPDATING CODE)
 
-# ============================================================
+
 
 # Enter folder & activate virtual environment
 
