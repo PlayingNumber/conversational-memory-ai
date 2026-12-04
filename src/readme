@@ -1,0 +1,8 @@
+cd C:\AI\Projects
+mkdir memory-chat-assistant
+cd memory-chat-assistant
+python -m venv .venv
+.\.venv\Scripts\activate
+
+ PS C:\AI\Projects\conversational-memory-ai> python .\src\Streaming_chat.py
+python 

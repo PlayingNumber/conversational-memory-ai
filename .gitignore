@@ -1,0 +1,18 @@
+Set-Location C:\AI\Projects\conversational-memory-ai
+
+@'
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & local config files
+.env
+.env.*
+'@ | Out-File -FilePath .gitignore -Encoding utf8
